@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0284c7&height=210&section=header&text=Nafees%20Ahmed%20Shihab&fontSize=40&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Lead%20Flutter%20Developer%20%E2%80%A2%20Mobile%20Architect%20%E2%80%A2%20AI-Augmented%20Engineer&descSize=15&descAlignY=57"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0284c7&height=210&section=header&text=Nafees%20Ahmed%20Shihab%20(NAS)&fontSize=38&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Lead%20Flutter%20Developer%20%E2%80%A2%20Mobile%20Architect%20%E2%80%A2%20AI-Augmented%20Engineer&descSize=15&descAlignY=57"/>
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://cv.nasdev.site/">
@@ -37,7 +37,7 @@
 ### ⚡ Engineering Profile
 
 ```yaml
-name: Nafees Ahmed Shihab (Nas)
+name: Nafees Ahmed Shihab (NAS)
 role: Lead Flutter Developer & Mobile Architect
 location: Dhaka, Bangladesh
 focus:
@@ -131,10 +131,16 @@ details: https://cv.nasdev.site/
 ## 📊 GitHub Telemetry
 
 <a href="https://github.com/NasShihab">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=NasShihab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats"/>
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NasShihab&theme=tokyonight" alt="GitHub Profile Summary"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/NasShihab">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NasShihab&theme=tokyonight" alt="GitHub Stats"/>
 </a>
 <a href="https://github.com/NasShihab">
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasShihab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages"/>
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NasShihab&theme=tokyonight" alt="Top Languages"/>
 </a>
 
 <br/>
@@ -143,24 +149,16 @@ details: https://cv.nasdev.site/
   <img src="https://streak-stats.demolab.com/?user=NasShihab&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak"/>
 </a>
 
-<br/>
-
-<a href="https://github.com/NasShihab">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=NasShihab&bg_color=0d1117&color=38bdf8&line=0284c7&point=f8fafc&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</a>
-
 </div>
 
 <br/>
 
-<!-- Contribution Snake -->
+<!-- Contribution Heatmap -->
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
-</picture>
+<a href="https://github.com/NasShihab">
+  <img width="92%" src="https://ghchart.rshah.org/38BDF8/NasShihab" alt="GitHub Contribution Chart" />
+</a>
 
 </div>
 
