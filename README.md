@@ -1,74 +1,140 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=190&section=header&text=Nafees%20Ahmed%20Shihab&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Lead%20Flutter%20Developer%20%7C%20Mobile%20Architect%20%7C%20AI-Augmented%20Engineer&descSize=15&descAlignY=58"/>
+<!-- Hero Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0284c7&height=210&section=header&text=Nafees%20Ahmed%20Shihab&fontSize=40&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Lead%20Flutter%20Developer%20%E2%80%A2%20Mobile%20Architect%20%E2%80%A2%20AI-Augmented%20Engineer&descSize=15&descAlignY=57"/>
 
-<!-- Typing Animation -->
+<!-- Dynamic Typing Tagline -->
 <a href="https://cv.nasdev.site/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=65&lines=Lead+Flutter+Developer+%26+Mobile+Architect+%F0%9F%9A%80;Clean+Architecture+%7C+Android+%26+iOS+Systems+%F0%9F%8E%AF;AI-Augmented+Engineering+%26+Agentic+Workflows+%F0%9F%A4%96;PKI+%26+Offline+Cryptographic+Security+%F0%9F%94%90;Play+Store+%26+App+Store+Lifecycle+Owner+%F0%9F%93%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=55&lines=Architecting+Cross-Platform+Mobile+Systems+with+Flutter+%26+Dart+%F0%9F%9A%80;Orchestrating+AI-Augmented+Engineering+%26+Agentic+Workflows+%F0%9F%A4%96;PKI+Security+%E2%80%A2+Offline+Verification+%E2%80%A2+ML+Kit+Integrations+%F0%9F%94%90;End-to-End+Google+Play+%26+Apple+App+Store+Lifecycle+Owner+%F0%9F%93%B1" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Full_CV_&_Details-cv.nasdev.site-0284C7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://cv.nasdev.site/)
-![](https://komarev.com/ghpvc/?username=nasshihab&style=for-the-badge&color=1e3a8a)
+<!-- Quick Action Pills -->
+<a href="https://cv.nasdev.site/" target="_blank">
+  <img src="https://img.shields.io/badge/📄_Full_CV_%26_Details-cv.nasdev.site-0284C7?style=for-the-badge&labelColor=0F172A" alt="Full CV"/>
+</a>
+<a href="https://www.youtube.com/channel/UCkC_dCceTw9o1-Rq4IxK2HQ" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0F172A" alt="YouTube"/>
+</a>
+<a href="https://linkedin.com/in/nas" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn"/>
+</a>
+<a href="https://t.me/nasshihab" target="_blank">
+  <img src="https://img.shields.io/badge/Telegram-@nasshihab-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0F172A" alt="Telegram"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=nasshihab&style=for-the-badge&color=0284C7&labelColor=0F172A&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
----
+<br/>
 
-## 👋 About Me
+<!-- Profile Overview & Focus Matrix -->
+<table>
+  <tr>
+    <td width="55%" valign="top">
 
-Cross-platform **Lead Mobile Application Developer & Mobile Architect** based in **Dhaka, Bangladesh**, specializing in **Flutter (Dart)**, **Android & iOS systems**, and **AI-Augmented Software Engineering** (Google Antigravity, Claude Code). Focused on end-to-end mobile delivery, Clean Architecture, API quality assurance, and complete Google Play & Apple App Store release management.
+### ⚡ Engineering Profile
 
-> 📄 **Want my full profile, background, and details? Visit [cv.nasdev.site](https://cv.nasdev.site/)**
+```yaml
+name: Nafees Ahmed Shihab (Nas)
+role: Lead Flutter Developer & Mobile Architect
+location: Dhaka, Bangladesh
+focus:
+  - Flutter & Dart (Android / iOS)
+  - Clean Architecture, MVVM & SOLID
+  - AI-Augmented Engineering (Antigravity, Claude)
+  - PKI, Offline Verification & ML Kit
+  - Play Store & App Store Release Ownership
+details: https://cv.nasdev.site/
+```
 
----
+> 📄 **For my full profile, background, and details, visit [cv.nasdev.site](https://cv.nasdev.site/)**
+
+  </td>
+  <td width="45%" valign="top">
+
+### 🧩 Core Stack Icons
 
 <div align="center">
+  <br/>
+  <a href="https://cv.nasdev.site/">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin,swift&perline=5" alt="Mobile Stack" />
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,firebase,sqlite,postman&perline=5" alt="Backend & API Stack" />
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&perline=5" alt="Tools & Design" />
+  </a>
+</div>
 
-## 🛠️ Tech Stack & Languages
+  </td>
+  </tr>
+</table>
 
-### 📱 Mobile & Architecture
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0284c7?style=for-the-badge&logo=blueprint&logoColor=white)
+<br/>
 
-### 🤖 AI-Augmented Engineering & Backend
-![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge&logo=postman&logoColor=white)
+<!-- 2x2 Engineering Pillars -->
+<div align="center">
 
-### 🔐 Security, ML & Tools
-![PKI](https://img.shields.io/badge/PKI%20%26%20X.509-00599C?style=for-the-badge&logo=letsencrypt&logoColor=white)
-![Google ML Kit](https://img.shields.io/badge/Google%20ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+## 🏗️ Engineering Pillars
 
 </div>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
+### 📱 Mobile Architecture & State
+- **Core:** Flutter, Dart, Android & iOS Architecture
+- **Patterns:** Clean Architecture, MVVM, SOLID, Dependency Injection
+- **State:** Riverpod, Provider, GetX, Reactive Streams & Futures
+- **Persistence:** Offline-first caching with SQLite & Hive
+
+  </td>
+  <td width="50%" valign="top">
+
+### 🤖 AI-Augmented Engineering
+- **Agents:** Google Antigravity, Claude Code & Agentic Workflows
+- **Practices:** Prompt & Context Engineering, LLM Tool Calling & MCP
+- **Full-Stack Delivery:** Agent-orchestrated **Python (FastAPI)** microservices & cloud deployments
+- **Quality:** Automated code auditing & rapid MVP scaffolding
+
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🔐 Security & Native Integrations
+- **Cryptography:** Public Key Infrastructure (PKI) & Offline Verification
+- **AI / Vision:** Google ML Kit & real-time on-device processing
+- **Hardware & UI:** QR/Barcode generation & Native Platform Channels
+- **Networking:** Resilient RESTful APIs & token lifecycle handling
+
+  </td>
+  <td width="50%" valign="top">
+
+### 🚀 Store Lifecycle & QA Ownership
+- **Distribution:** Google Play Console & Apple App Store Connect
+- **Release Ops:** Signing keys, certificates, provisioning profiles & TestFlight
+- **Verification:** API contract testing & end-to-end mobile QA
+- **Leadership:** System planning, architecture & technical demos
+
+  </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- GitHub Telemetry Dashboard -->
 <div align="center">
 
-## 📊 GitHub Analytics
+## 📊 GitHub Telemetry
 
 <a href="https://github.com/NasShihab">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NasShihab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats"/>
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=NasShihab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats"/>
 </a>
 <a href="https://github.com/NasShihab">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasShihab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages"/>
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasShihab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages"/>
 </a>
 
 <br/>
@@ -77,25 +143,45 @@ Cross-platform **Lead Mobile Application Developer & Mobile Architect** based in
   <img src="https://streak-stats.demolab.com/?user=NasShihab&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak"/>
 </a>
 
+<br/>
+
+<a href="https://github.com/NasShihab">
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=NasShihab&bg_color=0d1117&color=38bdf8&line=0284c7&point=f8fafc&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+</a>
+
+</div>
+
+<br/>
+
+<!-- Contribution Snake -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
+</picture>
+
 </div>
 
 ---
 
+<!-- Social Dock -->
 <div align="center">
 
-## 🤝 Let's Connect
+## 🤝 Connect & Follow
 
 <a href="https://cv.nasdev.site/" target="_blank">
   <img src="https://img.shields.io/badge/CV%20%2F%20Portfolio-0284C7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="CV / Portfolio"/>
+</a>
+<a href="https://www.youtube.com/channel/UCkC_dCceTw9o1-Rq4IxK2HQ" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 <a href="https://linkedin.com/in/nas" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://t.me/nasshihab" target="_blank">
   <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="https://www.youtube.com/channel/UCkC_dCceTw9o1-Rq4IxK2HQ" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 <a href="https://github.com/NasShihab" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -119,25 +205,11 @@ Cross-platform **Lead Mobile Application Developer & Mobile Architect** based in
   <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
 </a>
 
-</div>
-
----
-
-<div align="center">
-
-<!-- Quote Section -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
-
 <br/><br/>
 
-<!-- Snake Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg">
-</picture>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
 
 </div>
 
 <!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0284c7&height=110&section=footer"/>
