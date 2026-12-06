@@ -46,10 +46,7 @@ focus:
   - AI-Augmented Engineering (Antigravity, Claude)
   - PKI, Offline Verification & ML Kit
   - Play Store & App Store Release Ownership
-github_accounts:
-  - https://github.com/NasShihab
-  - https://github.com/nasshihab2
-  - https://github.com/flutterwithnas
+github_accounts: 3 Active Accounts (Primary + 2 Masked Secondary)
 details: https://cv.nasdev.site/
 ```
 
@@ -168,38 +165,26 @@ details: https://cv.nasdev.site/
 
 <br/>
 
-<!-- Additional GitHub Accounts -->
+<!-- Additional GitHub Accounts (Masked) -->
 <div align="center">
 
-### 🌐 Other GitHub Accounts
+### 🌐 Additional GitHub Accounts (Masked)
 
-<a href="https://github.com/nasshihab2" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-@nasshihab2-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="nasshihab2"/>
-</a>
+<img src="https://img.shields.io/badge/Account_%232-Stats_&_Languages-1e3a8a?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Secondary Account 1"/>
 
 <br/>
 
-<a href="https://github.com/nasshihab2">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nasshihab2&theme=tokyonight" alt="nasshihab2 Stats"/>
-</a>
-<a href="https://github.com/nasshihab2">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nasshihab2&theme=tokyonight" alt="nasshihab2 Top Languages"/>
-</a>
+<img height="165" src="./assets/alt-1-stats.svg" alt="Secondary Account 1 Stats"/>
+<img height="165" src="./assets/alt-1-langs.svg" alt="Secondary Account 1 Top Languages"/>
 
 <br/><br/>
 
-<a href="https://github.com/flutterwithnas" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-@flutterwithnas-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="flutterwithnas"/>
-</a>
+<img src="https://img.shields.io/badge/Account_%233-Stats_&_Languages-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Secondary Account 2"/>
 
 <br/>
 
-<a href="https://github.com/flutterwithnas">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=flutterwithnas&theme=tokyonight" alt="flutterwithnas Stats"/>
-</a>
-<a href="https://github.com/flutterwithnas">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=flutterwithnas&theme=tokyonight" alt="flutterwithnas Top Languages"/>
-</a>
+<img height="165" src="./assets/alt-2-stats.svg" alt="Secondary Account 2 Stats"/>
+<img height="165" src="./assets/alt-2-langs.svg" alt="Secondary Account 2 Top Languages"/>
 
 </div>
 

@@ -1,0 +1,37 @@
+name: Update Masked Account Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch masked stats SVGs
+        env:
+          ALT_USER_1: ${{ secrets.ALT_USER_1 }}
+          ALT_USER_2: ${{ secrets.ALT_USER_2 }}
+        run: |
+          if [ -n "$ALT_USER_1" ]; then
+            curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=${ALT_USER_1}&theme=tokyonight" -o assets/alt-1-stats.svg
+            curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=${ALT_USER_1}&theme=tokyonight" -o assets/alt-1-langs.svg
+          fi
+          if [ -n "$ALT_USER_2" ]; then
+            curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=${ALT_USER_2}&theme=tokyonight" -o assets/alt-2-stats.svg
+            curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=${ALT_USER_2}&theme=tokyonight" -o assets/alt-2-langs.svg
+          fi
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git diff --staged --quiet || git commit -m "chore: refresh masked account stats"
+          git push
