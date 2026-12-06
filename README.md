@@ -46,6 +46,10 @@ focus:
   - AI-Augmented Engineering (Antigravity, Claude)
   - PKI, Offline Verification & ML Kit
   - Play Store & App Store Release Ownership
+github_accounts:
+  - https://github.com/NasShihab
+  - https://github.com/nasshihab2
+  - https://github.com/flutterwithnas
 details: https://cv.nasdev.site/
 ```
 
@@ -158,6 +162,43 @@ details: https://cv.nasdev.site/
 
 <a href="https://github.com/NasShihab">
   <img width="92%" src="https://ghchart.rshah.org/38BDF8/NasShihab" alt="GitHub Contribution Chart" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- Additional GitHub Accounts -->
+<div align="center">
+
+### 🌐 Other GitHub Accounts
+
+<a href="https://github.com/nasshihab2" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-@nasshihab2-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="nasshihab2"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/nasshihab2">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nasshihab2&theme=tokyonight" alt="nasshihab2 Stats"/>
+</a>
+<a href="https://github.com/nasshihab2">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nasshihab2&theme=tokyonight" alt="nasshihab2 Top Languages"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/flutterwithnas" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-@flutterwithnas-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="flutterwithnas"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/flutterwithnas">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=flutterwithnas&theme=tokyonight" alt="flutterwithnas Stats"/>
+</a>
+<a href="https://github.com/flutterwithnas">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=flutterwithnas&theme=tokyonight" alt="flutterwithnas Top Languages"/>
 </a>
 
 </div>
