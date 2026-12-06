@@ -2,7 +2,7 @@ name: Update Masked Account Stats
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 18 * * *' # 12:00 AM GMT+6
   workflow_dispatch:
 
 permissions:
