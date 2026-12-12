@@ -44,12 +44,12 @@
 
     <!-- Top Header -->
     <g transform="translate(28, 22)">
-      <text x="0" y="14" class="mono" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.2">ENGINEERING PILLARS</text>
-      <text x="0" y="36" class="sans" font-size="17" font-weight="700" fill="#f8fafc">Production Systems Across Mobile, AI, Security &amp; Store Ops</text>
+      <text x="0" y="14" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8" letter-spacing="1.2">ENGINEERING PILLARS</text>
+      <text x="0" y="36" class="sans" font-size="18.5" font-weight="700" fill="#f8fafc">Production Systems Across Mobile, AI, Security &amp; Store Ops</text>
 
       <g transform="translate(734, 6)">
         <rect x="0" y="0" width="130" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="65" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">4 CORE DOMAINS</text>
+        <text x="65" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#38bdf8">4 CORE DOMAINS</text>
       </g>
     </g>
 
@@ -59,40 +59,40 @@
       <g>
         <rect x="0" y="0" width="424" height="112" rx="12" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#38bdf8"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">Mobile Architecture &amp; State</text>
-        <text x="16" y="54" class="sans" font-size="12" fill="#cbd5e1">â€¢ Flutter &amp; Dart cross-platform apps (Android / iOS)</text>
-        <text x="16" y="75" class="sans" font-size="12" fill="#cbd5e1">â€¢ Clean Architecture, MVVM, SOLID &amp; modular DI</text>
-        <text x="16" y="96" class="sans" font-size="12" fill="#94a3b8">â€¢ Riverpod, Provider, GetX &amp; offline SQLite / Hive</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">Mobile Architecture &amp; State</text>
+        <text x="16" y="54" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Flutter &amp; Dart cross-platform apps (Android / iOS)</text>
+        <text x="16" y="75" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Clean Architecture, MVVM, SOLID &amp; modular DI</text>
+        <text x="16" y="96" class="sans" font-size="13.5" fill="#94a3b8">â€¢ Riverpod, Provider, GetX &amp; offline SQLite / Hive</text>
       </g>
 
       <!-- Card 2: AI-Augmented Engineering -->
       <g transform="translate(440, 0)">
         <rect x="0" y="0" width="424" height="112" rx="12" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#818cf8"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">AI-Augmented Engineering</text>
-        <text x="16" y="54" class="sans" font-size="12" fill="#cbd5e1">â€¢ Google Antigravity, Claude Code &amp; agent workflows</text>
-        <text x="16" y="75" class="sans" font-size="12" fill="#cbd5e1">â€¢ Prompt &amp; Context Engineering, Tool Calling &amp; MCP</text>
-        <text x="16" y="96" class="sans" font-size="12" fill="#94a3b8">â€¢ Agent-orchestrated Python (FastAPI) microservices</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">AI-Augmented Engineering</text>
+        <text x="16" y="54" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Google Antigravity, Claude Code &amp; agent workflows</text>
+        <text x="16" y="75" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Prompt &amp; Context Engineering, Tool Calling &amp; MCP</text>
+        <text x="16" y="96" class="sans" font-size="13.5" fill="#94a3b8">â€¢ Agent-orchestrated Python (FastAPI) microservices</text>
       </g>
 
       <!-- Card 3: Security, PKI & Native Hardware -->
       <g transform="translate(0, 126)">
         <rect x="0" y="0" width="424" height="112" rx="12" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#34d399"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">Security, PKI &amp; Native Hardware</text>
-        <text x="16" y="54" class="sans" font-size="12" fill="#cbd5e1">â€¢ Public Key Infrastructure (PKI) &amp; offline QR verify</text>
-        <text x="16" y="75" class="sans" font-size="12" fill="#cbd5e1">â€¢ Google ML Kit face detection &amp; real-time liveness</text>
-        <text x="16" y="96" class="sans" font-size="12" fill="#94a3b8">â€¢ Platform Channels, POS thermal printers &amp; RFID/IoT</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">Security, PKI &amp; Native Hardware</text>
+        <text x="16" y="54" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Public Key Infrastructure (PKI) &amp; offline QR verify</text>
+        <text x="16" y="75" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Google ML Kit face detection &amp; real-time liveness</text>
+        <text x="16" y="96" class="sans" font-size="13.5" fill="#94a3b8">â€¢ Platform Channels, POS thermal printers &amp; RFID/IoT</text>
       </g>
 
       <!-- Card 4: Store Lifecycle & QA Ownership -->
       <g transform="translate(440, 126)">
         <rect x="0" y="0" width="424" height="112" rx="12" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#fbbf24"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">Store Lifecycle &amp; QA Ownership</text>
-        <text x="16" y="54" class="sans" font-size="12" fill="#cbd5e1">â€¢ Google Play Console &amp; Apple App Store Connect</text>
-        <text x="16" y="75" class="sans" font-size="12" fill="#cbd5e1">â€¢ Signing keys, provisioning profiles &amp; TestFlight</text>
-        <text x="16" y="96" class="sans" font-size="12" fill="#94a3b8">â€¢ API contract testing, mobile QA &amp; team mentorship</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">Store Lifecycle &amp; QA Ownership</text>
+        <text x="16" y="54" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Google Play Console &amp; Apple App Store Connect</text>
+        <text x="16" y="75" class="sans" font-size="13.5" fill="#cbd5e1">â€¢ Signing keys, provisioning profiles &amp; TestFlight</text>
+        <text x="16" y="96" class="sans" font-size="13.5" fill="#94a3b8">â€¢ API contract testing, mobile QA &amp; team mentorship</text>
       </g>
     </g>
   </g>

@@ -44,13 +44,13 @@
 
     <!-- Header -->
     <g transform="translate(28, 22)">
-      <text x="0" y="14" class="mono" font-size="11" font-weight="700" fill="#818cf8" letter-spacing="1.2">MULTI-ACCOUNT FOOTPRINT</text>
-      <text x="0" y="36" class="sans" font-size="16.5" font-weight="700" fill="#f8fafc">Additional GitHub Accounts (Identities Masked)</text>
+      <text x="0" y="14" class="mono" font-size="12.5" font-weight="700" fill="#818cf8" letter-spacing="1.2">MULTI-ACCOUNT FOOTPRINT</text>
+      <text x="0" y="36" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Additional GitHub Accounts (Identities Masked)</text>
 
       <g transform="translate(658, 6)">
         <rect x="0" y="0" width="206" height="28" rx="14" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
         <circle cx="15" cy="14" r="3.5" fill="#34d399"/>
-        <text x="27" y="18" class="mono" font-size="10" font-weight="600" fill="#6ee7b7">AUTO-SYNCED â€¢ 12 AM GMT+6</text>
+        <text x="27" y="18" class="mono" font-size="11.5" font-weight="600" fill="#6ee7b7">AUTO-SYNCED â€¢ 12 AM GMT+6</text>
       </g>
     </g>
 
@@ -60,34 +60,34 @@
       <g>
         <rect x="0" y="0" width="424" height="150" rx="13" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#818cf8"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">Account #2</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">Account #2</text>
         <rect x="122" y="14" width="76" height="20" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="160" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#c7d2fe">MASKED</text>
+        <text x="160" y="27.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#c7d2fe">MASKED</text>
 
         <!-- Stats Mini Row -->
         <g transform="translate(16, 48)">
           <rect x="0" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="10" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">COMMITS</text>
-          <text id="alt1-commits" x="10" y="39" class="sans" font-size="18" font-weight="700" fill="#818cf8">77</text>
+          <text x="10" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">COMMITS</text>
+          <text id="alt1-commits" x="10" y="39" class="sans" font-size="19.5" font-weight="700" fill="#818cf8">77</text>
 
           <rect x="100" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="110" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">STARS</text>
-          <text id="alt1-stars" x="110" y="39" class="sans" font-size="18" font-weight="700" fill="#fbbf24">0</text>
+          <text x="110" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">STARS</text>
+          <text id="alt1-stars" x="110" y="39" class="sans" font-size="19.5" font-weight="700" fill="#fbbf24">0</text>
 
           <rect x="200" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="210" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">PRS / ISSUES</text>
-          <text id="alt1-prs-issues" x="210" y="39" class="sans" font-size="18" font-weight="700" fill="#34d399">0 / 1</text>
+          <text x="210" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">PRS / ISSUES</text>
+          <text id="alt1-prs-issues" x="210" y="39" class="sans" font-size="19.5" font-weight="700" fill="#34d399">0 / 1</text>
 
           <rect x="300" y="0" width="92" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="310" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">CONTRIB</text>
-          <text id="alt1-contrib" x="310" y="39" class="sans" font-size="18" font-weight="700" fill="#f8fafc">1</text>
+          <text x="310" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">CONTRIB</text>
+          <text id="alt1-contrib" x="310" y="39" class="sans" font-size="19.5" font-weight="700" fill="#f8fafc">1</text>
         </g>
 
         <!-- Languages Strip -->
         <g transform="translate(16, 112)">
-          <text x="0" y="15" class="mono" font-size="10" font-weight="600" fill="#64748b">TOP LANGUAGES:</text>
+          <text x="0" y="15" class="mono" font-size="11.5" font-weight="600" fill="#64748b">TOP LANGUAGES:</text>
           <rect x="102" y="0" width="290" height="24" rx="7" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1"/>
-          <text id="alt1-langs" x="114" y="16" class="mono" font-size="10.5" font-weight="600" fill="#c7d2fe">HTML  •  C++</text>
+          <text id="alt1-langs" x="114" y="16" class="mono" font-size="12" font-weight="600" fill="#c7d2fe">HTML  •  C++</text>
         </g>
       </g>
 
@@ -95,42 +95,42 @@
       <g transform="translate(440, 0)">
         <rect x="0" y="0" width="424" height="150" rx="13" fill="#11192c" fill-opacity="0.86" stroke="#1e293b" stroke-width="1"/>
         <rect x="16" y="16" width="4" height="18" rx="2" fill="#38bdf8"/>
-        <text x="29" y="30" class="sans" font-size="14.5" font-weight="700" fill="#f1f5f9">Account #3</text>
+        <text x="29" y="30" class="sans" font-size="15.7" font-weight="700" fill="#f1f5f9">Account #3</text>
         <rect x="122" y="14" width="76" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="160" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#bae6fd">MASKED</text>
+        <text x="160" y="27.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#bae6fd">MASKED</text>
 
         <!-- Stats Mini Row -->
         <g transform="translate(16, 48)">
           <rect x="0" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="10" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">COMMITS</text>
-          <text id="alt2-commits" x="10" y="39" class="sans" font-size="18" font-weight="700" fill="#38bdf8">24</text>
+          <text x="10" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">COMMITS</text>
+          <text id="alt2-commits" x="10" y="39" class="sans" font-size="19.5" font-weight="700" fill="#38bdf8">24</text>
 
           <rect x="100" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="110" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">STARS</text>
-          <text id="alt2-stars" x="110" y="39" class="sans" font-size="18" font-weight="700" fill="#fbbf24">5</text>
+          <text x="110" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">STARS</text>
+          <text id="alt2-stars" x="110" y="39" class="sans" font-size="19.5" font-weight="700" fill="#fbbf24">5</text>
 
           <rect x="200" y="0" width="94" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="210" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">PRS / ISSUES</text>
-          <text id="alt2-prs-issues" x="210" y="39" class="sans" font-size="18" font-weight="700" fill="#34d399">0 / 0</text>
+          <text x="210" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">PRS / ISSUES</text>
+          <text id="alt2-prs-issues" x="210" y="39" class="sans" font-size="19.5" font-weight="700" fill="#34d399">0 / 0</text>
 
           <rect x="300" y="0" width="92" height="50" rx="9" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-          <text x="310" y="18" class="mono" font-size="9" font-weight="600" fill="#64748b">CONTRIB</text>
-          <text id="alt2-contrib" x="310" y="39" class="sans" font-size="18" font-weight="700" fill="#f8fafc">1</text>
+          <text x="310" y="18" class="mono" font-size="10.5" font-weight="600" fill="#64748b">CONTRIB</text>
+          <text id="alt2-contrib" x="310" y="39" class="sans" font-size="19.5" font-weight="700" fill="#f8fafc">1</text>
         </g>
 
         <!-- Languages Strip -->
         <g transform="translate(16, 112)">
-          <text x="0" y="15" class="mono" font-size="10" font-weight="600" fill="#64748b">TOP LANGUAGES:</text>
+          <text x="0" y="15" class="mono" font-size="11.5" font-weight="600" fill="#64748b">TOP LANGUAGES:</text>
           <rect x="102" y="0" width="290" height="24" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
-          <text id="alt2-langs" x="114" y="16" class="mono" font-size="10.5" font-weight="600" fill="#bae6fd">C++  •  Dart</text>
+          <text id="alt2-langs" x="114" y="16" class="mono" font-size="12" font-weight="600" fill="#bae6fd">C++  •  Dart</text>
         </g>
       </g>
     </g>
 
     <!-- Bottom Combined Strip -->
     <g transform="translate(28, 248)">
-      <text id="alt-combined-summary" x="0" y="0" class="mono" font-size="10.5" fill="#94a3b8">Combined Secondary Footprint: 101 Commits  •  5 Stars  •  0 PRs  •  1 Issues</text>
-      <text x="864" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">Synced from GitHub Secrets</text>
+      <text id="alt-combined-summary" x="0" y="0" class="mono" font-size="12" fill="#94a3b8">Combined Secondary Footprint: 101 Commits  •  5 Stars  •  0 PRs  •  1 Issues</text>
+      <text x="864" y="0" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#38bdf8">Synced from GitHub Secrets</text>
     </g>
   </g>
 

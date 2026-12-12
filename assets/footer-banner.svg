@@ -33,13 +33,13 @@
     <rect x="0" y="0" width="920" height="3" fill="url(#accentGrad)" opacity="0.85"/>
 
     <g transform="translate(28, 34)">
-      <text x="0" y="4" class="sans" font-size="13.5" font-weight="700" fill="#e2e8f0">"Clean code + Scalable architecture + Seamless UX = Successful product"</text>
-      <text x="0" y="28" class="sans" font-size="11.5" fill="#94a3b8">Crafted with Flutter, Dart &amp; AI-Augmented Engineering  â€¢  Nafees Ahmed Shihab (NAS)</text>
+      <text x="0" y="4" class="sans" font-size="14.7" font-weight="700" fill="#e2e8f0">"Clean code + Scalable architecture + Seamless UX = Successful product"</text>
+      <text x="0" y="28" class="sans" font-size="13" fill="#94a3b8">Crafted with Flutter, Dart &amp; AI-Augmented Engineering  â€¢  Nafees Ahmed Shihab (NAS)</text>
 
       <g transform="translate(648, -6)">
         <rect x="0" y="0" width="216" height="34" rx="17" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
         <circle cx="16" cy="17" r="3.5" fill="#38bdf8"/>
-        <text x="28" y="21" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">cv.nasdev.site â€¢ sdk.nasdev.site</text>
+        <text x="28" y="21" class="mono" font-size="12" font-weight="600" fill="#38bdf8">cv.nasdev.site â€¢ sdk.nasdev.site</text>
       </g>
     </g>
   </g>
