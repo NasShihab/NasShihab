@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="236" viewBox="0 0 920 236" role="img" aria-label="Nafees Ahmed Shihab (NAS) — Lead Flutter Developer, Mobile Architect &amp; AI-Augmented Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <radialGradient id="glowTR" cx="88%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBL" cx="12%" cy="92%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="918" height="234" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="920" height="236" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="920" height="236" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="920" height="236" fill="url(#glowTR)"/>
+    <rect x="0" y="0" width="920" height="236" fill="url(#glowBL)"/>
+    <rect x="0" y="0" width="920" height="3" fill="url(#accentGrad)" opacity="0.85"/>
+
+    <!-- Top Status Row & Headline -->
+    <g transform="translate(28, 24)">
+      <!-- NS Monogram -->
+      <rect x="0" y="6" width="56" height="56" rx="15" fill="url(#logoGrad)"/>
+      <rect x="0.75" y="6.75" width="54.5" height="54.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+      <text x="28" y="42" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.5">NS</text>
+
+      <!-- Status Pills -->
+      <g transform="translate(72, 0)">
+        <rect x="0" y="0" width="332" height="22" rx="11" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="13" cy="11" r="3.8" fill="#34d399"/>
+        <text x="24" y="14.5" class="mono" font-size="10" font-weight="600" fill="#6ee7b7">DHAKA, BANGLADESH  •  ARCHITECTURE &amp; LEAD</text>
+
+        <rect x="342" y="0" width="218" height="22" rx="11" fill="#0c4a6e" fill-opacity="0.48" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="355" cy="11" r="3.8" fill="#38bdf8"/>
+        <text x="366" y="14.5" class="mono" font-size="10" font-weight="600" fill="#bae6fd">VERIFIED PUBLISHER • nasdev.site</text>
+      </g>
+
+      <!-- Headline & Role -->
+      <text x="72" y="57" class="sans" font-size="31" font-weight="800" fill="#f8fafc" letter-spacing="-0.6">Nafees Ahmed Shihab (NAS)</text>
+      <text x="72" y="80" class="sans" font-size="15" font-weight="600" fill="#38bdf8">Lead Flutter Developer  •  Mobile Architect  •  AI-Augmented Engineer</text>
+      <text x="72" y="102" class="sans" font-size="12.5" fill="#94a3b8">Architecting resilient Flutter systems, cryptographic PKI verification, on-device ML &amp; agentic workflows.</text>
+    </g>
+
+    <!-- Bottom 4 Bento Highlight Tiles -->
+    <g transform="translate(28, 146)">
+      <!-- Tile 1: Architecture -->
+      <g>
+        <rect x="0" y="0" width="204" height="66" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="13" width="3" height="13" rx="1.5" fill="#38bdf8"/>
+        <text x="24" y="23.5" class="mono" font-size="10" font-weight="600" fill="#38bdf8" letter-spacing="0.7">ARCHITECTURE</text>
+        <text x="14" y="47" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Clean Arch • MVVM • SOLID</text>
+      </g>
+
+      <!-- Tile 2: AI-Augmented -->
+      <g transform="translate(220, 0)">
+        <rect x="0" y="0" width="204" height="66" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="13" width="3" height="13" rx="1.5" fill="#818cf8"/>
+        <text x="24" y="23.5" class="mono" font-size="10" font-weight="600" fill="#818cf8" letter-spacing="0.7">AI-AUGMENTED</text>
+        <text x="14" y="47" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Antigravity • Claude • MCP</text>
+      </g>
+
+      <!-- Tile 3: Security & ML -->
+      <g transform="translate(440, 0)">
+        <rect x="0" y="0" width="204" height="66" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="13" width="3" height="13" rx="1.5" fill="#34d399"/>
+        <text x="24" y="23.5" class="mono" font-size="10" font-weight="600" fill="#34d399" letter-spacing="0.7">SECURITY &amp; ML</text>
+        <text x="14" y="47" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">PKI • Offline QR • ML Kit</text>
+      </g>
+
+      <!-- Tile 4: Published SDK -->
+      <g transform="translate(660, 0)">
+        <rect x="0" y="0" width="204" height="66" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="13" width="3" height="13" rx="1.5" fill="#fbbf24"/>
+        <text x="24" y="23.5" class="mono" font-size="10" font-weight="600" fill="#fbbf24" letter-spacing="0.7">PUBLISHED SDK</text>
+        <text id="hero-sdk-summary" x="14" y="47" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">nas_flutter_sdk (150/160)</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="918.5" height="234.5" rx="17.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.25"/>
+</svg>

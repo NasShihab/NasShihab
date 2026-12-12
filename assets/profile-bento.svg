@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="316" viewBox="0 0 920 316" role="img" aria-label="Engineering Profile and Core Stack">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="glowTR" cx="88%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBL" cx="12%" cy="92%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="918" height="314" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="920" height="316" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="920" height="316" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="920" height="316" fill="url(#glowTR)"/>
+    <rect x="0" y="0" width="920" height="316" fill="url(#glowBL)"/>
+    <rect x="0" y="0" width="920" height="3" fill="url(#accentGrad)" opacity="0.85"/>
+
+    <!-- Left Window: engineering_profile.yaml -->
+    <g transform="translate(28, 24)">
+      <rect x="0" y="0" width="476" height="268" rx="12" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="476" height="30" rx="12" fill="#0d1424"/>
+      <rect x="0" y="18" width="476" height="12" fill="#0d1424"/>
+      <line x1="0" y1="30" x2="476" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4.5" fill="#ef4444" opacity="0.85"/>
+      <circle cx="31" cy="15" r="4.5" fill="#f59e0b" opacity="0.85"/>
+      <circle cx="46" cy="15" r="4.5" fill="#10b981" opacity="0.85"/>
+      <text x="238" y="19" text-anchor="middle" class="mono" font-size="10.5" fill="#64748b">engineering_profile.yaml</text>
+
+      <!-- Syntax Highlighted YAML Lines (19px spacing) -->
+      <text x="18" y="52" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">name:</tspan>
+        <tspan fill="#86efac"> "Nafees Ahmed Shihab (NAS)"</tspan>
+      </text>
+      <text x="18" y="71" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">role:</tspan>
+        <tspan fill="#86efac"> "Lead Flutter Developer &amp; Architect"</tspan>
+      </text>
+      <text x="18" y="90" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">company:</tspan>
+        <tspan fill="#86efac"> "Spectrum IT Solutions Ltd."</tspan>
+      </text>
+      <text x="18" y="109" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">location:</tspan>
+        <tspan fill="#86efac"> "Dhaka, Bangladesh"</tspan>
+      </text>
+      <text x="18" y="128" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">patterns:</tspan>
+        <tspan fill="#94a3b8"> [</tspan><tspan fill="#fcd34d">"Clean Arch"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"MVVM"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SOLID"</tspan><tspan fill="#94a3b8">]</tspan>
+      </text>
+      <text x="18" y="147" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">state:</tspan>
+        <tspan fill="#94a3b8"> [</tspan><tspan fill="#fcd34d">"Riverpod"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"Provider"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"GetX"</tspan><tspan fill="#94a3b8">]</tspan>
+      </text>
+      <text x="18" y="166" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">ai_agents:</tspan>
+        <tspan fill="#94a3b8"> [</tspan><tspan fill="#c084fc">"Antigravity"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"Claude"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"MCP"</tspan><tspan fill="#94a3b8">]</tspan>
+      </text>
+      <text x="18" y="185" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">security:</tspan>
+        <tspan fill="#94a3b8"> [</tspan><tspan fill="#6ee7b7">"PKI"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"Digital Sig"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"ML Kit"</tspan><tspan fill="#94a3b8">]</tspan>
+      </text>
+      <text x="18" y="204" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">releases:</tspan>
+        <tspan fill="#94a3b8"> [</tspan><tspan fill="#86efac">"Google Play"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"App Store"</tspan><tspan fill="#94a3b8">]</tspan>
+      </text>
+      <text x="18" y="223" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">accounts:</tspan>
+        <tspan fill="#e2e8f0"> "3 GitHub (1 Primary + 2 Masked)"</tspan>
+      </text>
+      <text x="18" y="242" class="mono" font-size="11.2">
+        <tspan fill="#7dd3fc">portfolio:</tspan>
+        <tspan fill="#38bdf8"> "https://cv.nasdev.site"</tspan>
+      </text>
+    </g>
+
+    <!-- Right Stack Matrix: 3 Stacked Bento Cards -->
+    <g transform="translate(520, 24)">
+      <!-- Card 1: Mobile & Native Core -->
+      <g>
+        <rect x="0" y="0" width="372" height="82" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="14" width="4" height="16" rx="2" fill="#38bdf8"/>
+        <text x="26" y="27" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Mobile &amp; Native Core</text>
+        <g transform="translate(14, 42)">
+          <rect x="0" y="0" width="54" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="27" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">Flutter</text>
+
+          <rect x="61" y="0" width="44" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="83" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">Dart</text>
+
+          <rect x="112" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="142" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">Android</text>
+
+          <rect x="179" y="0" width="40" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="199" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">iOS</text>
+
+          <rect x="226" y="0" width="54" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="253" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">Kotlin</text>
+
+          <rect x="287" y="0" width="52" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="313" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">Swift</text>
+        </g>
+      </g>
+
+      <!-- Card 2: Backend, Cloud & Persistence -->
+      <g transform="translate(0, 93)">
+        <rect x="0" y="0" width="372" height="82" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="14" width="4" height="16" rx="2" fill="#818cf8"/>
+        <text x="26" y="27" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Backend, Cloud &amp; Persistence</text>
+        <g transform="translate(14, 42)">
+          <rect x="0" y="0" width="66" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="33" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">FastAPI</text>
+
+          <rect x="74" y="0" width="58" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="103" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">Python</text>
+
+          <rect x="140" y="0" width="70" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="175" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">Firebase</text>
+
+          <rect x="218" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="248" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">SQLite</text>
+
+          <rect x="286" y="0" width="52" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="312" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">Hive</text>
+        </g>
+      </g>
+
+      <!-- Card 3: AI, Security & Release Tooling -->
+      <g transform="translate(0, 186)">
+        <rect x="0" y="0" width="372" height="82" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <rect x="14" y="14" width="4" height="16" rx="2" fill="#34d399"/>
+        <text x="26" y="27" class="sans" font-size="13.5" font-weight="700" fill="#f1f5f9">AI, Security &amp; Release Tooling</text>
+        <g transform="translate(14, 42)">
+          <rect x="0" y="0" width="92" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="46" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#a7f3d0">Antigravity</text>
+
+          <rect x="99" y="0" width="58" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="128" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#a7f3d0">ML Kit</text>
+
+          <rect x="164" y="0" width="44" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="186" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#a7f3d0">PKI</text>
+
+          <rect x="215" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="245" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#a7f3d0">Docker</text>
+
+          <rect x="282" y="0" width="56" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="310" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#a7f3d0">Figma</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="918.5" height="314.5" rx="17.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.25"/>
+</svg>

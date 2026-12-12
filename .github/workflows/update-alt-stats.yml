@@ -28,10 +28,14 @@ jobs:
             curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=${ALT_USER_2}&theme=tokyonight" -o assets/alt-2-langs.svg
           fi
 
-      - name: Commit updated SVGs
+      - name: Sync nas_flutter_sdk stats from pub.dev
+        continue-on-error: true
+        run: python3 .github/scripts/update_pub_stats.py
+
+      - name: Commit updated stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/*.svg
-          git diff --staged --quiet || git commit -m "chore: refresh masked account stats"
+          git add assets/*.svg index.html
+          git diff --staged --quiet || git commit -m "chore: refresh profile & pub.dev stats"
           git push
