@@ -9,7 +9,7 @@
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://cv.nasdev.site/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Architecting+Cross-Platform+Mobile+Systems+with+Flutter+%26+Dart+%F0%9F%9A%80;Orchestrating+AI-Augmented+Engineering+%26+Agentic+Workflows+%F0%9F%A4%96;PKI+Security+%E2%80%A2+Offline+Verification+%E2%80%A2+ML+Kit+Integrations+%F0%9F%94%90;End-to-End+Google+Play+%26+Apple+App+Store+Lifecycle+Owner+%F0%9F%93%B1" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Architecting+Cross-Platform+Mobile+Systems+with+Flutter+%26+Dart+%F0%9F%9A%80;Orchestrating+AI-Augmented+Engineering+%26+Agentic+Workflows+%F0%9F%A4%96;PKI+Security+%E2%80%A2+Offline+Verification+%E2%80%A2+ML+Kit+Integrations+%F0%9F%94%90;End-to-End+Google+Play+%26+Apple+App+Store+Lifecycle+Owner+%F0%9F%93%B1" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -99,7 +99,11 @@
 <!-- GitHub Telemetry Dashboard -->
 <div align="center">
 
-## 📊 GitHub Telemetry &amp; Multi-Account Footprint
+<a href="https://github.com/NasShihab" target="_blank">
+  <img width="96%" src="./assets/telemetry-header.svg" alt="GitHub Telemetry — Primary & Multi-Account Engineering Activity"/>
+</a>
+
+<br/><br/>
 
 <a href="https://github.com/NasShihab" target="_blank">
   <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NasShihab&theme=tokyonight" alt="GitHub Profile Summary"/>
@@ -134,30 +138,10 @@
   <img width="96%" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/nasshihab/nasshihab/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-</div>
-
-<br/>
-
-<!-- Additional GitHub Accounts (Masked) -->
-<div align="center">
-
-### 🌐 Additional GitHub Accounts (Masked)
-
-<img src="https://img.shields.io/badge/Account_%232-Stats_%26_Languages-1e3a8a?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Secondary Account 1"/>
-
-<br/>
-
-<img height="165" src="./assets/alt-1-stats.svg" alt="Secondary Account 1 Stats"/>
-<img height="165" src="./assets/alt-1-langs.svg" alt="Secondary Account 1 Top Languages"/>
-
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Account_%233-Stats_%26_Languages-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Secondary Account 2"/>
-
-<br/>
-
-<img height="165" src="./assets/alt-2-stats.svg" alt="Secondary Account 2 Stats"/>
-<img height="165" src="./assets/alt-2-langs.svg" alt="Secondary Account 2 Top Languages"/>
+<!-- Multi-Account Footprint Bento (Masked & Auto-Synced) -->
+<img width="96%" src="./assets/multi-account-bento.svg" alt="Additional GitHub Accounts — Identities Masked & Auto-Synced"/>
 
 </div>
 

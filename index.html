@@ -13,7 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;family=Roboto+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -32,8 +32,8 @@
       --muted: #94a3b8;
       --dim: #64748b;
       --radius: 18px;
-      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+      --sans: 'Roboto', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      --mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -1359,21 +1359,71 @@
         </div>
 
         <div class="telemetry-grid" style="margin-top:20px;">
-          <div class="telemetry-box">
-            <div class="eyebrow" style="margin-bottom:10px;">Account #2 (Masked)</div>
-            <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
-              <img src="./assets/alt-1-stats.svg" alt="Secondary Account 1 Stats" />
-              <img src="./assets/alt-1-langs.svg" alt="Secondary Account 1 Top Languages" />
+          <div class="stat-tile" style="padding:18px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+              <div style="display:flex; align-items:center; gap:9px;">
+                <span class="bar-accent" style="background:var(--indigo);"></span>
+                <strong style="font-size:1rem;">Account #2</strong>
+              </div>
+              <span class="pill" style="color:#c7d2fe; border-color:rgba(129,140,248,0.4); background:rgba(30,27,75,0.65);">MASKED</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin-bottom:12px;">
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Commits</div>
+                <div id="html-alt1-commits" style="font-size:1.15rem; font-weight:700; color:var(--indigo); margin-top:2px;">77</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Stars</div>
+                <div id="html-alt1-stars" style="font-size:1.15rem; font-weight:700; color:var(--amber); margin-top:2px;">0</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">PR / Issue</div>
+                <div id="html-alt1-prs-issues" style="font-size:1.15rem; font-weight:700; color:var(--emerald); margin-top:2px;">0 / 1</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Contrib</div>
+                <div id="html-alt1-contrib" style="font-size:1.15rem; font-weight:700; color:var(--text); margin-top:2px;">1</div>
+              </div>
+            </div>
+            <div style="font-family:var(--mono); font-size:0.75rem; color:var(--muted);">
+              TOP LANGUAGES: <span id="html-alt1-langs" style="color:#c7d2fe; font-weight:600;">HTML &bull; C++</span>
             </div>
           </div>
 
-          <div class="telemetry-box">
-            <div class="eyebrow" style="margin-bottom:10px;">Account #3 (Masked)</div>
-            <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
-              <img src="./assets/alt-2-stats.svg" alt="Secondary Account 2 Stats" />
-              <img src="./assets/alt-2-langs.svg" alt="Secondary Account 2 Top Languages" />
+          <div class="stat-tile" style="padding:18px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+              <div style="display:flex; align-items:center; gap:9px;">
+                <span class="bar-accent" style="background:var(--sky);"></span>
+                <strong style="font-size:1rem;">Account #3</strong>
+              </div>
+              <span class="pill pill-sky">MASKED</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin-bottom:12px;">
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Commits</div>
+                <div id="html-alt2-commits" style="font-size:1.15rem; font-weight:700; color:var(--sky); margin-top:2px;">24</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Stars</div>
+                <div id="html-alt2-stars" style="font-size:1.15rem; font-weight:700; color:var(--amber); margin-top:2px;">5</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">PR / Issue</div>
+                <div id="html-alt2-prs-issues" style="font-size:1.15rem; font-weight:700; color:var(--emerald); margin-top:2px;">0 / 0</div>
+              </div>
+              <div style="background:#070b14; border:1px solid #1e293b; border-radius:9px; padding:10px;">
+                <div class="stat-label">Contrib</div>
+                <div id="html-alt2-contrib" style="font-size:1.15rem; font-weight:700; color:var(--text); margin-top:2px;">1</div>
+              </div>
+            </div>
+            <div style="font-family:var(--mono); font-size:0.75rem; color:var(--muted);">
+              TOP LANGUAGES: <span id="html-alt2-langs" style="color:#bae6fd; font-weight:600;">C++ &bull; Dart</span>
             </div>
           </div>
+        </div>
+
+        <div id="html-alt-combined" style="margin-top:14px; font-family:var(--mono); font-size:0.75rem; color:var(--muted); text-align:center;">
+          Combined Secondary Footprint: 101 Commits &bull; 5 Stars &bull; 0 PRs &bull; 1 Issues &bull; Auto-Synced Nightly
         </div>
       </div>
     </section>

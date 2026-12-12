@@ -31,8 +31,8 @@
   </defs>
 
   <style>
-    .sans { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Menlo, monospace; }
+    .sans { font-family: 'Roboto', 'Noto Sans', Arial, Helvetica, sans-serif; }
+    .mono { font-family: 'Roboto Mono', 'Roboto', 'DejaVu Sans Mono', Consolas, monospace; }
   </style>
 
   <g clip-path="url(#cardClip)">
