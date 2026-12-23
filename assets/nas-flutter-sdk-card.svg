@@ -104,18 +104,18 @@
       <g>
         <rect x="0" y="0" width="204" height="78" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
         <text x="16" y="24" class="sans" font-size="12" font-weight="600" fill="#64748b" letter-spacing="0.8">PUB POINTS</text>
-        <text id="pub-points-granted" x="16" y="51" class="sans" font-size="25.5" font-weight="700" fill="#f8fafc">0</text>
-        <text id="pub-points-max" x="64" y="50" class="sans" font-size="15.2" font-weight="500" fill="#64748b">/ 0</text>
+        <text id="pub-points-granted" x="16" y="51" class="sans" font-size="25.5" font-weight="700" fill="#f8fafc">150</text>
+        <text id="pub-points-max" x="64" y="50" class="sans" font-size="15.2" font-weight="500" fill="#64748b">/ 160</text>
         <!-- Progress bar -->
         <rect x="16" y="61" width="172" height="5" rx="2.5" fill="#1e293b"/>
-        <rect id="pub-points-bar" x="16" y="61" width="0" height="5" rx="2.5" fill="url(#barGrad)"/>
+        <rect id="pub-points-bar" x="16" y="61" width="161" height="5" rx="2.5" fill="url(#barGrad)"/>
       </g>
 
       <!-- Tile 2: 30-Day Downloads -->
       <g transform="translate(220, 0)">
         <rect x="0" y="0" width="204" height="78" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
         <text x="16" y="24" class="sans" font-size="12" font-weight="600" fill="#64748b" letter-spacing="0.8">DOWNLOADS (30D)</text>
-        <text id="pub-downloads-30d" x="16" y="52" class="sans" font-size="25.5" font-weight="700" fill="#38bdf8">1,826+</text>
+        <text id="pub-downloads-30d" x="16" y="52" class="sans" font-size="25.5" font-weight="700" fill="#38bdf8">1,843+</text>
         <text id="pub-releases" x="16" y="68" class="sans" font-size="12.5" fill="#94a3b8">19 releases since Nov 2026</text>
       </g>
 

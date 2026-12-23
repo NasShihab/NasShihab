@@ -101,7 +101,7 @@
         <rect x="0" y="0" width="204" height="66" rx="12" fill="#11192c" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
         <rect x="14" y="13" width="3" height="13" rx="1.5" fill="#fbbf24"/>
         <text x="24" y="23.5" class="mono" font-size="11.5" font-weight="600" fill="#fbbf24" letter-spacing="0.7">PUBLISHED SDK</text>
-        <text id="hero-sdk-summary" x="14" y="47" class="sans" font-size="14.7" font-weight="700" fill="#f1f5f9">nas_flutter_sdk (0/0)</text>
+        <text id="hero-sdk-summary" x="14" y="47" class="sans" font-size="14.7" font-weight="700" fill="#f1f5f9">nas_flutter_sdk (150/160)</text>
       </g>
     </g>
   </g>
